@@ -1,0 +1,168 @@
+{
+  "hero": {
+    "title": "Festive Collection",
+    "subtitle": "Rich zari, celebratory hues — handpicked for weddings & festivals",
+    "image": "/assets/banners/festive-hero.jpg"
+  },
+  "editorsPicks": [202, 204, 212],
+  "products": [
+    {
+      "id": 201,
+      "name": "Banarasi Silk Zari – Crimson",
+      "priceINR": 5899,
+      "images": ["/assets/products/f201a.jpg", "/assets/products/f201b.jpg"],
+      "fabric": "Silk",
+      "colors": ["Red", "Gold"],
+      "occasion": ["Wedding", "Festive"],
+      "isNew": true,
+      "createdAt": "2025-08-12"
+    },
+    {
+      "id": 202,
+      "name": "Kanjivaram Pure Silk – Temple Border",
+      "priceINR": 7299,
+      "images": ["/assets/products/f202a.jpg", "/assets/products/f202b.jpg"],
+      "fabric": "Silk",
+      "colors": ["Maroon", "Gold"],
+      "occasion": ["Wedding"],
+      "weave": "Kanjivaram",
+      "isNew": true,
+      "createdAt": "2025-08-11"
+    },
+    {
+      "id": 203,
+      "name": "Organza Pastel – Mint Glow",
+      "priceINR": 2599,
+      "images": ["/assets/products/f203a.jpg", "/assets/products/f203b.jpg"],
+      "fabric": "Organza",
+      "colors": ["Mint", "Gold"],
+      "occasion": ["Party", "Festive"],
+      "isNew": true,
+      "createdAt": "2025-08-10"
+    },
+    {
+      "id": 204,
+      "name": "Banarasi Silk Zari – Onyx",
+      "priceINR": 6499,
+      "images": ["/assets/products/f204a.jpg"],
+      "fabric": "Silk",
+      "colors": ["Black", "Gold"],
+      "occasion": ["Festive", "Reception"],
+      "isNew": true,
+      "isLimited": true,
+      "createdAt": "2025-08-09"
+    },
+    {
+      "id": 205,
+      "name": "Tussar Handloom Classic – Natural Gold",
+      "priceINR": 3399,
+      "images": ["/assets/products/f205a.jpg"],
+      "fabric": "Tussar",
+      "colors": ["Natural", "Gold"],
+      "occasion": ["Festive", "Reception"],
+      "isNew": true,
+      "createdAt": "2025-08-08"
+    },
+    {
+      "id": 206,
+      "name": "Chanderi Silk – Saffron Shine",
+      "priceINR": 2999,
+      "images": ["/assets/products/f206a.jpg", "/assets/products/f206b.jpg"],
+      "fabric": "Silk",
+      "colors": ["Saffron", "Gold"],
+      "occasion": ["Festive"],
+      "isNew": true,
+      "createdAt": "2025-08-07"
+    },
+    {
+      "id": 207,
+      "name": "Kanjivaram Inspired – Ruby Border",
+      "priceINR": 6899,
+      "images": ["/assets/products/f207a.jpg"],
+      "fabric": "Silk",
+      "colors": ["Red", "Gold"],
+      "occasion": ["Wedding", "Festive"],
+      "weave": "Kanjivaram",
+      "isNew": true,
+      "createdAt": "2025-08-06"
+    },
+    {
+      "id": 208,
+      "name": "Organza Pastel – Blush Dream",
+      "priceINR": 2499,
+      "images": ["/assets/products/f208a.jpg"],
+      "fabric": "Organza",
+      "colors": ["Blush", "Gold"],
+      "occasion": ["Party"],
+      "isNew": true,
+      "createdAt": "2025-08-05"
+    },
+    {
+      "id": 209,
+      "name": "Banarasi Brocade – Royal Blue",
+      "priceINR": 5799,
+      "images": ["/assets/products/f209a.jpg", "/assets/products/f209b.jpg"],
+      "fabric": "Silk",
+      "colors": ["Royal Blue", "Gold"],
+      "occasion": ["Festive", "Sangeet"],
+      "isNew": true,
+      "createdAt": "2025-08-04"
+    },
+    {
+      "id": 210,
+      "name": "Tussar Ghicha – Ivory Gleam",
+      "priceINR": 3199,
+      "images": ["/assets/products/f210a.jpg"],
+      "fabric": "Tussar",
+      "colors": ["Ivory", "Gold"],
+      "occasion": ["Festive", "Daytime"],
+      "isNew": true,
+      "createdAt": "2025-08-03"
+    },
+    {
+      "id": 211,
+      "name": "Cotton Silk – Emerald Zari",
+      "priceINR": 2799,
+      "images": ["/assets/products/f211a.jpg"],
+      "fabric": "Silk",
+      "colors": ["Emerald", "Gold"],
+      "occasion": ["Festive"],
+      "isNew": true,
+      "createdAt": "2025-08-02"
+    },
+    {
+      "id": 212,
+      "name": "Banarasi Tissue – Champagne",
+      "priceINR": 6999,
+      "images": ["/assets/products/f212a.jpg", "/assets/products/f212b.jpg"],
+      "fabric": "Silk",
+      "colors": ["Champagne", "Gold"],
+      "occasion": ["Reception", "Festive"],
+      "isNew": true,
+      "createdAt": "2025-07-31"
+    },
+    {
+      "id": 213,
+      "name": "Kanjivaram Pure – Coal & Gold Checks",
+      "priceINR": 7599,
+      "images": ["/assets/products/f213a.jpg"],
+      "fabric": "Silk",
+      "colors": ["Black", "Gold"],
+      "occasion": ["Wedding"],
+      "weave": "Kanjivaram",
+      "isNew": true,
+      "createdAt": "2025-07-29"
+    },
+    {
+      "id": 214,
+      "name": "Organza Pastel – Lavender Mist",
+      "priceINR": 2699,
+      "images": ["/assets/products/f214a.jpg", "/assets/products/f214b.jpg"],
+      "fabric": "Organza",
+      "colors": ["Lavender", "Gold"],
+      "occasion": ["Party", "Festive"],
+      "isNew": true,
+      "createdAt": "2025-08-01"
+    }
+  ]
+}

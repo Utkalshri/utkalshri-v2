@@ -1,0 +1,55 @@
+{
+  "hero": {
+    "title": "New This Week",
+    "subtitle": "Fresh weaves, limited drops — updated every Friday",
+    "image": "/assets/banners/new-hero.jpg"
+  },
+  "editorsPicks": [101, 103, 104],
+  "products": [
+    {
+      "id": 101,
+      "name": "Handloom Cotton Ikat",
+      "priceINR": 1895,
+      "images": ["/assets/products/saree7.jpeg","/assets/products/p101b.jpg"],
+      "fabric": "Cotton",
+      "colors": ["Red","Black"],
+      "occasion": ["Everyday"],
+      "isNew": true,
+      "createdAt": "2025-08-10"
+    },
+    {
+      "id": 102,
+      "name": "Banarasi Silk Zari",
+      "priceINR": 5499,
+      "images": ["/assets/products/p102a.jpg","/assets/products/p102b.jpg"],
+      "fabric": "Silk",
+      "colors": ["Gold","Maroon"],
+      "occasion": ["Wedding","Festive"],
+      "isNew": true,
+      "createdAt": "2025-08-09"
+    },
+    {
+      "id": 103,
+      "name": "Tussar Handloom Classic",
+      "priceINR": 3299,
+      "images": ["/assets/products/saree8.jpeg"],
+      "fabric": "Tussar",
+      "colors": ["Natural","Black"],
+      "occasion": ["Festive"],
+      "isLimited": true,
+      "isNew": true,
+      "createdAt": "2025-08-08"
+    },
+    {
+      "id": 104,
+      "name": "Organza Pastel Drape",
+      "priceINR": 2399,
+      "images": ["/assets/products/p104a.jpg","/assets/products/p104b.jpg"],
+      "fabric": "Organza",
+      "colors": ["Peach","Mint"],
+      "occasion": ["Party","Festive"],
+      "isNew": true,
+      "createdAt": "2025-08-07"
+    }
+  ]
+}
